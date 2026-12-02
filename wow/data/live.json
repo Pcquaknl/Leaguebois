@@ -3,7 +3,7 @@
   "mode": "live",
   "status": "ready",
   "levelCap": 60,
-  "generatedAt": "2026-12-01T09:23:51.161Z",
+  "generatedAt": "2026-12-02T07:07:28.456Z",
   "characters": [
     {
       "id": "sylvex-stormcoast",
@@ -35841,6 +35841,836 @@
         }
       ],
       "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "sylvex-stormcoast",
+      "at": "2026-12-02T07:07:29.151Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 31,
+      "class": "Rogue",
+      "race": "Night Elf",
+      "faction": "ALLIANCE",
+      "itemLevel": 16,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/76/8992076-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/76/8992076-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Neck",
+          "id": 281290,
+          "name": "Replica Crescent Necklace",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_11.jpg",
+          "itemLevel": 26
+        },
+        {
+          "slot": "Shoulders",
+          "id": 5404,
+          "name": "Serpent's Shoulders",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_08.jpg",
+          "itemLevel": 23
+        },
+        {
+          "slot": "Chest",
+          "id": 271212,
+          "name": "Bloodied Chestwraps",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandage_14.jpg",
+          "itemLevel": 22,
+          "enchantId": 8481,
+          "enchant": "Stamina +2 and Armor +16"
+        },
+        {
+          "slot": "Waist",
+          "id": 14567,
+          "name": "Bristlebark Belt",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_03.jpg",
+          "itemLevel": 23
+        },
+        {
+          "slot": "Legs",
+          "id": 10410,
+          "name": "Leggings of the Fang",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_11.jpg",
+          "itemLevel": 22,
+          "enchantId": 8481,
+          "enchant": "Stamina +2 and Armor +16"
+        },
+        {
+          "slot": "Feet",
+          "id": 252425,
+          "name": "Dark Leather Boots",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_05.jpg",
+          "itemLevel": 15,
+          "enchantId": 8481,
+          "enchant": "Stamina +2 and Armor +16"
+        },
+        {
+          "slot": "Wrists",
+          "id": 3202,
+          "name": "Forest Leather Bracers",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_06.jpg",
+          "itemLevel": 24
+        },
+        {
+          "slot": "Hands",
+          "id": 10413,
+          "name": "Gloves of the Fang",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_18.jpg",
+          "itemLevel": 19,
+          "enchantId": 8481,
+          "enchant": "Stamina +2 and Armor +16"
+        },
+        {
+          "slot": "Ring 1",
+          "id": 279867,
+          "name": "Slain Baron's Signet",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_19.jpg",
+          "itemLevel": 23
+        },
+        {
+          "slot": "Back",
+          "id": 271097,
+          "name": "Spiritwraith Drape",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_12.jpg",
+          "itemLevel": 18
+        },
+        {
+          "slot": "Main Hand",
+          "id": 273809,
+          "name": "Hamhock's Cleaver",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_axe_01.jpg",
+          "itemLevel": 30
+        },
+        {
+          "slot": "Off Hand",
+          "id": 5191,
+          "name": "Cruel Barb",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_24.jpg",
+          "itemLevel": 24
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "fyvix-stormcoast",
+      "at": "2026-12-02T07:07:29.278Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 39,
+      "class": "Mage",
+      "race": "Human",
+      "faction": "ALLIANCE",
+      "guild": "Campfire Chronicles",
+      "itemLevel": 34,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/116/10769524-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/116/10769524-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Head",
+          "id": 10289,
+          "name": "Durable Hat of the Owl",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_15.jpg",
+          "itemLevel": 32
+        },
+        {
+          "slot": "Neck",
+          "id": 281321,
+          "name": "Giantstone Medallion",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_15.jpg",
+          "itemLevel": 32
+        },
+        {
+          "slot": "Shoulders",
+          "id": 3560,
+          "name": "Mantle of Honor",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_05.jpg",
+          "itemLevel": 35
+        },
+        {
+          "slot": "Chest",
+          "id": 9623,
+          "name": "Civinad Robes",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_18.jpg",
+          "itemLevel": 37,
+          "enchantId": 8485,
+          "enchant": "Spell Power +4 and Armor +24"
+        },
+        {
+          "slot": "Waist",
+          "id": 273039,
+          "name": "Blightleaf Rope",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_10.jpg",
+          "itemLevel": 34
+        },
+        {
+          "slot": "Legs",
+          "id": 279878,
+          "name": "Apprentice Sorcerer's Slacks",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_10.jpg",
+          "itemLevel": 41
+        },
+        {
+          "slot": "Feet",
+          "id": 9820,
+          "name": "Durable Boots of the Prophet",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_03.jpg",
+          "itemLevel": 31
+        },
+        {
+          "slot": "Wrists",
+          "id": 279883,
+          "name": "Mutinous Cuffs",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
+          "itemLevel": 42
+        },
+        {
+          "slot": "Hands",
+          "id": 9609,
+          "name": "Shilly Mitts",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_27.jpg",
+          "itemLevel": 32
+        },
+        {
+          "slot": "Ring 1",
+          "id": 2043,
+          "name": "Ring of Forlorn Spirits",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_01.jpg",
+          "itemLevel": 35
+        },
+        {
+          "slot": "Ring 2",
+          "id": 271670,
+          "name": "Curl of Life",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_12.jpg",
+          "itemLevel": 33
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 274615,
+          "name": "Heart of the Primeval",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_elemental_primal_water.jpg",
+          "itemLevel": 40
+        },
+        {
+          "slot": "Trinket 2",
+          "id": 280766,
+          "name": "Satchel of Potions",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_08.jpg",
+          "itemLevel": 33
+        },
+        {
+          "slot": "Back",
+          "id": 9605,
+          "name": "Repairman's Cape",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_06.jpg",
+          "itemLevel": 32
+        },
+        {
+          "slot": "Main Hand",
+          "id": 281312,
+          "name": "Fallen Dragon's Scepter",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_staff_08.jpg",
+          "itemLevel": 32
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "lumi-stormcoast",
+      "at": "2026-12-02T07:07:29.303Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 42,
+      "class": "Hunter",
+      "race": "Human",
+      "faction": "ALLIANCE",
+      "itemLevel": 34,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/98/2205794-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/98/2205794-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Head",
+          "id": 279930,
+          "name": "Saltseer's Helm",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_15.jpg",
+          "itemLevel": 42
+        },
+        {
+          "slot": "Neck",
+          "id": 7746,
+          "name": "Explorers' League Commendation",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_01.jpg",
+          "itemLevel": 40
+        },
+        {
+          "slot": "Shoulders",
+          "id": 279879,
+          "name": "Rune-Etched Epaulets",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_25.jpg",
+          "itemLevel": 41
+        },
+        {
+          "slot": "Chest",
+          "id": 274938,
+          "name": "Gnollhide Tunic",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_02.jpg",
+          "itemLevel": 40
+        },
+        {
+          "slot": "Waist",
+          "id": 10403,
+          "name": "Blackened Defias Belt",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_26.jpg",
+          "itemLevel": 22
+        },
+        {
+          "slot": "Legs",
+          "id": 9624,
+          "name": "Triprunner Dungarees",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_08.jpg",
+          "itemLevel": 37
+        },
+        {
+          "slot": "Feet",
+          "id": 279840,
+          "name": "Renewing Footpads",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_03.jpg",
+          "itemLevel": 36
+        },
+        {
+          "slot": "Wrists",
+          "id": 274931,
+          "name": "Fur-Lined Bracers",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_08.jpg",
+          "itemLevel": 38
+        },
+        {
+          "slot": "Hands",
+          "id": 274610,
+          "name": "Ritual-Binder's Gloves",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_15.jpg",
+          "itemLevel": 42
+        },
+        {
+          "slot": "Ring 1",
+          "id": 2933,
+          "name": "Seal of Wrynn",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_05.jpg",
+          "itemLevel": 31
+        },
+        {
+          "slot": "Ring 2",
+          "id": 276899,
+          "name": "Knucklebound Thimble",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_01.jpg",
+          "itemLevel": 38
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 280766,
+          "name": "Satchel of Potions",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_08.jpg",
+          "itemLevel": 33
+        },
+        {
+          "slot": "Back",
+          "id": 271716,
+          "name": "Explorer's League Dustcover",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_21.jpg",
+          "itemLevel": 33
+        },
+        {
+          "slot": "Main Hand",
+          "id": 274601,
+          "name": "Harpoon of Command",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_spear_04.jpg",
+          "itemLevel": 40
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "carl-stormcoast",
+      "at": "2026-12-02T07:07:29.240Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 21,
+      "class": "Priest",
+      "race": "Gnome",
+      "faction": "ALLIANCE",
+      "itemLevel": 10,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/255/12294399-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/255/12294399-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Chest",
+          "id": 6561,
+          "name": "Seer's Padded Armor",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shirt_02.jpg",
+          "itemLevel": 21
+        },
+        {
+          "slot": "Waist",
+          "id": 253887,
+          "name": "Novice Ardent's Sash",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_43.jpg",
+          "itemLevel": 15
+        },
+        {
+          "slot": "Legs",
+          "id": 1832,
+          "name": "Lucky Trousers",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_06.jpg",
+          "itemLevel": 17
+        },
+        {
+          "slot": "Feet",
+          "id": 2983,
+          "name": "Seer's Boots",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_05.jpg",
+          "itemLevel": 17
+        },
+        {
+          "slot": "Wrists",
+          "id": 9793,
+          "name": "Ivycloth Bracelets of Magic",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_12.jpg",
+          "itemLevel": 25
+        },
+        {
+          "slot": "Hands",
+          "id": 2984,
+          "name": "Seer's Gloves",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_18.jpg",
+          "itemLevel": 18
+        },
+        {
+          "slot": "Ring 1",
+          "id": 286737,
+          "name": "Avala's Binding",
+          "quality": "common",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_07.jpg",
+          "itemLevel": 8
+        },
+        {
+          "slot": "Back",
+          "id": 279899,
+          "name": "Catacomb Cloak",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_11.jpg",
+          "itemLevel": 17
+        },
+        {
+          "slot": "Main Hand",
+          "id": 281254,
+          "name": "Invader's Mace",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_03.jpg",
+          "itemLevel": 17
+        },
+        {
+          "slot": "Off Hand",
+          "id": 279898,
+          "name": "Dwarven Tome",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_book_07.jpg",
+          "itemLevel": 17
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "ketakat-stormcoast",
+      "at": "2026-12-02T07:07:29.191Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 18,
+      "class": "Druid",
+      "race": "High Order Skyborne",
+      "faction": "ALLIANCE",
+      "itemLevel": 8,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/68/2342212-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/68/2342212-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Chest",
+          "id": 263401,
+          "name": "Martyr's Armor",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_skybornec60_b_01.jpg",
+          "itemLevel": 11,
+          "enchantId": 15,
+          "enchant": "Stamina +1 and Armor +8"
+        },
+        {
+          "slot": "Waist",
+          "id": 6379,
+          "name": "Inscribed Leather Belt",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_26.jpg",
+          "itemLevel": 17
+        },
+        {
+          "slot": "Legs",
+          "id": 263330,
+          "name": "Tracker's Pants",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pant_leather_skybornec60_b_01.jpg",
+          "itemLevel": 13,
+          "enchantId": 15,
+          "enchant": "Stamina +1 and Armor +8"
+        },
+        {
+          "slot": "Feet",
+          "id": 273875,
+          "name": "Empyrean Treads",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_leather_skybornec60_b_02.jpg",
+          "itemLevel": 15
+        },
+        {
+          "slot": "Wrists",
+          "id": 263338,
+          "name": "Defender's Bracers",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
+          "itemLevel": 13
+        },
+        {
+          "slot": "Hands",
+          "id": 263306,
+          "name": "Nightclaw Gloves",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_leather_skybornec60_b_02.jpg",
+          "itemLevel": 11,
+          "enchantId": 15,
+          "enchant": "Stamina +1 and Armor +8"
+        },
+        {
+          "slot": "Back",
+          "id": 3511,
+          "name": "Cloak of the People's Militia",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_14.jpg",
+          "itemLevel": 15
+        },
+        {
+          "slot": "Main Hand",
+          "id": 3193,
+          "name": "Oak Mallet of the Monkey",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_15.jpg",
+          "itemLevel": 21
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "zmatar-stormcoast",
+      "at": "2026-12-02T07:07:29.675Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 44,
+      "class": "Shaman",
+      "race": "Dwarf",
+      "faction": "ALLIANCE",
+      "guild": "Campfire Chronicles",
+      "itemLevel": 38,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/162/12843682-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/162/12843682-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Head",
+          "id": 7441,
+          "name": "Sentinel Cap of the Boar",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_15.jpg",
+          "itemLevel": 38
+        },
+        {
+          "slot": "Neck",
+          "id": 275004,
+          "name": "Chain of the Corruptor",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_19.jpg",
+          "itemLevel": 46
+        },
+        {
+          "slot": "Shoulders",
+          "id": 13132,
+          "name": "Skeletal Shoulders",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_11.jpg",
+          "itemLevel": 43
+        },
+        {
+          "slot": "Chest",
+          "id": 1715,
+          "name": "Polished Jazeraint Armor",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_chain_09.jpg",
+          "itemLevel": 44,
+          "enchantId": 8485,
+          "enchant": "Spell Power +4 and Armor +24"
+        },
+        {
+          "slot": "Waist",
+          "id": 7546,
+          "name": "Champion's Girdle of Strength",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_04.jpg",
+          "itemLevel": 46
+        },
+        {
+          "slot": "Legs",
+          "id": 274939,
+          "name": "Southern Watch Leggings",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_03.jpg",
+          "itemLevel": 40
+        },
+        {
+          "slot": "Feet",
+          "id": 4109,
+          "name": "Excelsior Boots",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_07.jpg",
+          "itemLevel": 41
+        },
+        {
+          "slot": "Wrists",
+          "id": 13199,
+          "name": "Crushridge Bindings",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_19.jpg",
+          "itemLevel": 41
+        },
+        {
+          "slot": "Hands",
+          "id": 274957,
+          "name": "Lumber Luggers",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_21.jpg",
+          "itemLevel": 38
+        },
+        {
+          "slot": "Ring 1",
+          "id": 6749,
+          "name": "Tiger Band",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_13.jpg",
+          "itemLevel": 32
+        },
+        {
+          "slot": "Ring 2",
+          "id": 2933,
+          "name": "Seal of Wrynn",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_05.jpg",
+          "itemLevel": 31
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 280766,
+          "name": "Satchel of Potions",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_08.jpg",
+          "itemLevel": 33
+        },
+        {
+          "slot": "Back",
+          "id": 9919,
+          "name": "Tracker's Cloak of Strength",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_01.jpg",
+          "itemLevel": 43
+        },
+        {
+          "slot": "Main Hand",
+          "id": 279480,
+          "name": "Bigger Rock on Bigger Stick",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_mace_04.jpg",
+          "itemLevel": 47
+        }
+      ],
+      "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "maradonnie-stormcoast",
+      "at": "2026-12-02T07:07:29.459Z",
+      "observedAt": "2026-12-02T07:07:33.456Z",
+      "level": 60,
+      "class": "Druid",
+      "race": "Night Elf",
+      "faction": "ALLIANCE",
+      "guild": "Eternal Solace",
+      "itemLevel": 54,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/216/16046296-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/216/16046296-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Head",
+          "id": 252485,
+          "name": "Warbear Helm",
+          "quality": "epic",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_31.jpg",
+          "itemLevel": 61
+        },
+        {
+          "slot": "Neck",
+          "id": 9641,
+          "name": "Lifeblood Amulet",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_02.jpg",
+          "itemLevel": 50
+        },
+        {
+          "slot": "Shoulders",
+          "id": 10774,
+          "name": "Fleshhide Shoulders",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_28.jpg",
+          "itemLevel": 42
+        },
+        {
+          "slot": "Chest",
+          "id": 15064,
+          "name": "Warbear Harness",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_04.jpg",
+          "itemLevel": 55
+        },
+        {
+          "slot": "Waist",
+          "id": 13118,
+          "name": "Serpentine Sash",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_25.jpg",
+          "itemLevel": 57
+        },
+        {
+          "slot": "Legs",
+          "id": 15065,
+          "name": "Warbear Woolies",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_wolf.jpg",
+          "itemLevel": 57
+        },
+        {
+          "slot": "Feet",
+          "id": 10106,
+          "name": "Wanderer's Boots of Stamina",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_07.jpg",
+          "itemLevel": 56
+        },
+        {
+          "slot": "Wrists",
+          "id": 270100,
+          "name": "Freebooter's Armband",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_16.jpg",
+          "itemLevel": 47
+        },
+        {
+          "slot": "Hands",
+          "id": 16712,
+          "name": "Shadowcraft Gloves",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_24.jpg",
+          "itemLevel": 59
+        },
+        {
+          "slot": "Ring 1",
+          "id": 11118,
+          "name": "Archaedic Stone of Regeneration",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_stone_15.jpg",
+          "itemLevel": 47
+        },
+        {
+          "slot": "Ring 2",
+          "id": 10710,
+          "name": "Dragonclaw Ring",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_04.jpg",
+          "itemLevel": 39
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 280065,
+          "name": "Behemoth Bones",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bone_01.jpg",
+          "itemLevel": 61
+        },
+        {
+          "slot": "Trinket 2",
+          "id": 2820,
+          "name": "Nifty Stopwatch",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_pocketwatch_01.jpg",
+          "itemLevel": 50
+        },
+        {
+          "slot": "Back",
+          "id": 18413,
+          "name": "Cloak of Warding",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_06.jpg",
+          "itemLevel": 62
+        },
+        {
+          "slot": "Main Hand",
+          "id": 15267,
+          "name": "Brutehammer of the Whale",
+          "quality": "uncommon",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_10.jpg",
+          "itemLevel": 63
+        }
+      ],
+      "source": "Armory WoW Forever"
     }
   ],
   "milestones": [
@@ -36112,14 +36942,14 @@
     "maradonnie-stormcoast": "ok"
   },
   "sourceTimes": {
-    "sylvex-stormcoast": "2026-12-01T09:23:52.255Z",
-    "fyvix-stormcoast": "2026-12-01T09:23:51.961Z",
-    "lumi-stormcoast": "2026-12-01T09:23:52.552Z",
-    "carl-stormcoast": "2026-12-01T09:23:52.092Z",
-    "zmatar-stormcoast": "2026-12-01T09:23:52.036Z",
-    "ketakat-stormcoast": "2026-12-01T09:23:51.934Z",
+    "sylvex-stormcoast": "2026-12-02T07:07:29.151Z",
+    "fyvix-stormcoast": "2026-12-02T07:07:29.278Z",
+    "lumi-stormcoast": "2026-12-02T07:07:29.303Z",
+    "carl-stormcoast": "2026-12-02T07:07:29.240Z",
+    "zmatar-stormcoast": "2026-12-02T07:07:29.675Z",
+    "ketakat-stormcoast": "2026-12-02T07:07:29.191Z",
     "rint-stormcoast": "2026-11-27T13:12:33.196Z",
-    "maradonnie-stormcoast": "2026-12-01T09:23:52.065Z"
+    "maradonnie-stormcoast": "2026-12-02T07:07:29.459Z"
   },
   "progression": {
     "dungeons": [],
