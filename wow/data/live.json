@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "status": "ready",
+  "status": "unavailable",
   "levelCap": 60,
-  "generatedAt": "2026-12-02T07:07:28.456Z",
+  "generatedAt": "2026-12-03T08:58:20.044Z",
   "characters": [
     {
       "id": "sylvex-stormcoast",
@@ -36932,14 +36932,14 @@
     }
   ],
   "sourceStatuses": {
-    "sylvex-stormcoast": "ok",
-    "fyvix-stormcoast": "ok",
-    "lumi-stormcoast": "ok",
-    "carl-stormcoast": "ok",
-    "ketakat-stormcoast": "ok",
-    "zmatar-stormcoast": "ok",
-    "rint-stormcoast": "ok",
-    "maradonnie-stormcoast": "ok"
+    "sylvex-stormcoast": "unavailable",
+    "fyvix-stormcoast": "unavailable",
+    "lumi-stormcoast": "unavailable",
+    "carl-stormcoast": "unavailable",
+    "ketakat-stormcoast": "unavailable",
+    "zmatar-stormcoast": "unavailable",
+    "rint-stormcoast": "unavailable",
+    "maradonnie-stormcoast": "unavailable"
   },
   "sourceTimes": {
     "sylvex-stormcoast": "2026-12-02T07:07:29.151Z",
