@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "status": "unavailable",
+  "status": "ready",
   "levelCap": 60,
-  "generatedAt": "2026-12-24T20:10:22.394Z",
+  "generatedAt": "2026-12-25T00:14:13.512Z",
   "characters": [
     {
       "id": "sylvex-stormcoast",
@@ -36671,6 +36671,152 @@
         }
       ],
       "source": "Armory WoW Forever"
+    },
+    {
+      "characterId": "maradonnie-stormcoast",
+      "at": "2026-12-23T05:38:52.402Z",
+      "observedAt": "2026-12-25T00:14:13.512Z",
+      "level": 60,
+      "class": "Druid",
+      "race": "Night Elf",
+      "faction": "ALLIANCE",
+      "guild": "Eternal Solace",
+      "itemLevel": 59,
+      "portrait": "https://render.worldofwarcraft.com/forever-eu/character/6855/216/16046296-avatar.jpg",
+      "render": "https://render.worldofwarcraft.com/forever-eu/character/6855/216/16046296-main-raw.png",
+      "equipment": [
+        {
+          "slot": "Head",
+          "id": 252485,
+          "name": "Warbear Helm",
+          "quality": "epic",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_31.jpg",
+          "itemLevel": 61
+        },
+        {
+          "slot": "Neck",
+          "id": 9641,
+          "name": "Lifeblood Amulet",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_necklace_02.jpg",
+          "itemLevel": 50
+        },
+        {
+          "slot": "Shoulders",
+          "id": 226798,
+          "name": "Feralheart Pauldrons",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_01.jpg",
+          "itemLevel": 65
+        },
+        {
+          "slot": "Chest",
+          "id": 15064,
+          "name": "Warbear Harness",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_04.jpg",
+          "itemLevel": 55
+        },
+        {
+          "slot": "Waist",
+          "id": 226797,
+          "name": "Feralheart Waistguard",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_15.jpg",
+          "itemLevel": 65
+        },
+        {
+          "slot": "Legs",
+          "id": 226799,
+          "name": "Feralheart Legguards",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_08.jpg",
+          "itemLevel": 66
+        },
+        {
+          "slot": "Feet",
+          "id": 226803,
+          "name": "Feralheart Treads",
+          "quality": "epic",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_08.jpg",
+          "itemLevel": 60,
+          "enchantId": 8737,
+          "enchant": "Speed Increase"
+        },
+        {
+          "slot": "Wrists",
+          "id": 226796,
+          "name": "Feralheart Wristguards",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_09.jpg",
+          "itemLevel": 65,
+          "enchantId": 8214,
+          "enchant": "Defense +9"
+        },
+        {
+          "slot": "Hands",
+          "id": 226802,
+          "name": "Feralheart Grips",
+          "quality": "epic",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_17.jpg",
+          "itemLevel": 55,
+          "enchantId": 8490,
+          "enchant": "Stamina +5 and Armor +40"
+        },
+        {
+          "slot": "Ring 1",
+          "id": 11118,
+          "name": "Archaedic Stone of Regeneration",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_stone_15.jpg",
+          "itemLevel": 47
+        },
+        {
+          "slot": "Ring 2",
+          "id": 15855,
+          "name": "Ring of Protection",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_26.jpg",
+          "itemLevel": 60
+        },
+        {
+          "slot": "Trinket 1",
+          "id": 280065,
+          "name": "Behemoth Bones",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bone_01.jpg",
+          "itemLevel": 61
+        },
+        {
+          "slot": "Trinket 2",
+          "id": 280032,
+          "name": "Bolt's Charged Eyeball",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_eye_01.jpg",
+          "itemLevel": 63
+        },
+        {
+          "slot": "Back",
+          "id": 18413,
+          "name": "Cloak of Warding",
+          "quality": "rare",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_06.jpg",
+          "itemLevel": 62,
+          "enchantId": 1889,
+          "enchant": "Armor +70"
+        },
+        {
+          "slot": "Main Hand",
+          "id": 19323,
+          "name": "The Unstoppable Force",
+          "quality": "epic",
+          "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_hammer_13.jpg",
+          "itemLevel": 60,
+          "enchantId": 1900,
+          "enchant": "Crusader"
+        }
+      ],
+      "source": "Armory WoW Forever"
     }
   ],
   "milestones": [
@@ -36932,14 +37078,14 @@
     }
   ],
   "sourceStatuses": {
-    "sylvex-stormcoast": "unavailable",
-    "fyvix-stormcoast": "unavailable",
-    "lumi-stormcoast": "unavailable",
-    "carl-stormcoast": "unavailable",
-    "ketakat-stormcoast": "unavailable",
-    "zmatar-stormcoast": "unavailable",
-    "rint-stormcoast": "unavailable",
-    "maradonnie-stormcoast": "unavailable"
+    "sylvex-stormcoast": "ok",
+    "fyvix-stormcoast": "ok",
+    "lumi-stormcoast": "ok",
+    "carl-stormcoast": "ok",
+    "ketakat-stormcoast": "ok",
+    "zmatar-stormcoast": "ok",
+    "rint-stormcoast": "ok",
+    "maradonnie-stormcoast": "ok"
   },
   "sourceTimes": {
     "sylvex-stormcoast": "2026-12-02T07:07:29.151Z",
@@ -36949,7 +37095,7 @@
     "zmatar-stormcoast": "2026-12-02T07:07:29.675Z",
     "ketakat-stormcoast": "2026-12-02T07:07:29.191Z",
     "rint-stormcoast": "2026-11-27T13:12:33.196Z",
-    "maradonnie-stormcoast": "2026-12-02T07:07:29.459Z"
+    "maradonnie-stormcoast": "2026-12-23T05:38:52.402Z"
   },
   "progression": {
     "dungeons": [],
