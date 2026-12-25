@@ -7,7 +7,7 @@ Open `index.html` in een moderne browser, of serveer de map lokaal met `python3 
 - Naam en voorbeeldverzendkosten: `CONFIG` bovenaan het script in `index.html`.
 - Producten, omschrijvingen, maten, voorraad en prijzen: `SEED` in `index.html`.
 - Op `#/beheer` kunnen prijzen en voorraad voor de demo in de huidige browser worden aangepast; dit gebruikt localStorage. De resetknop herstelt de voorbeelddata.
-- De shirts zijn gegenereerde SVG-placeholders en geen officiële productfoto's of clublogo's.
+- De acht modelbeelden in `models.webp` zijn AI-gegenereerde impressies op basis van de door de gebruiker aangeleverde portretfoto. De aanvullende shirtillustraties zijn SVG-placeholders. Er zijn geen officiële productfoto's of clublogo's.
 
 ## Voor livegang
 
